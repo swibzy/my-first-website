@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nice Messages</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin: 0;
+        padding: 40px 20px;
+        background-color: #f5f5f5;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    button {
+        font-size: 1.2rem;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 8px;
+        background-color: #4da6ff;
+        color: white;
+        cursor: pointer;
+    }
+
+    #popup {
+        display: none;
+        margin-top: 20px;
+        padding: 15px;
+        background-color: #dff0ff;
+        border-radius: 10px;
+        font-size: 1.1rem;
+    }
+</style>
+
+</head>
+<body>
+
+    <h1>Click the button 😊</h1>
+
+    <button onclick="showMessage()">Click me</button>
+
+    <div id="popup"></div>
+
+    <script>
+        function showMessage() {
+            const messages = [
+                "You're doing great 🌟",
+                "Keep going, you got this 💪",
+                "Nice job learning something new 😄",
+                "You're awesome just for trying ✨",
+                "Proud of you 👍"
+            ];
+
+            const popup = document.getElementById("popup");
+
+            const randomNumber = Math.floor(Math.random() * messages.length);
+            popup.textContent = messages[randomNumber];
+
+            popup.style.display = "block";
+
+            setTimeout(function () {
+                popup.style.display = "none";
+            }, 2300);
+        }
+    </script>
+
+</body>
+</html>
